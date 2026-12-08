@@ -220,7 +220,7 @@ CC BY-SA 4.0 требует сохранять ту же лицензию для
 
 ### Где сайт живёт сейчас
 
-**https://arsenbrsoyan987-eng.github.io/**
+**https://vitok-sport.ru/**
 
 Хостинг — GitHub Pages, бесплатный, без VPN и без ограничений по географии.
 Публикация выполняется из этой папки двумя пушами — в рабочую копию и в
@@ -239,18 +239,18 @@ git push origin main && git push pages main
 | Remote | Куда ведёт | Зачем |
 |---|---|---|
 | `origin` | `github.com/arsenbrsoyan987-eng/vitok` | рабочая копия исходников |
-| `pages` | `github.com/arsenbrsoyan987-eng/arsenbrsoyan987-eng.github.io` | то, что реально отдаётся посетителям |
+| `pages` | `github.com/arsenbrsoyan987-eng/vitok-sport.ru` | то, что реально отдаётся посетителям |
 
 ### Свой домен вместо github.io
 
 Когда купите домен, он подключается к тому же репозиторию:
 
-1. В настройках репозитория `arsenbrsoyan987-eng.github.io` → Settings → Pages →
+1. В настройках репозитория `vitok-sport.ru` → Settings → Pages →
    Custom domain вписать домен.
 2. У регистратора добавить DNS-записи, которые покажет GitHub:
    для корневого домена — четыре `A` на `185.199.108.153`, `185.199.109.153`,
    `185.199.110.153`, `185.199.111.153`; для `www` — `CNAME` на
-   `arsenbrsoyan987-eng.github.io`.
+   `vitok-sport.ru`.
 3. Дождаться проверки DNS и включить «Enforce HTTPS».
 4. В файлах сайта заменить адрес: `python3 tools/rename.py --domain "ваш-домен.ru"`,
    затем закоммитить и запушить.

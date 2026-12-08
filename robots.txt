@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /privacy.html
 
-Sitemap: https://arsenbrsoyan987-eng.github.io/sitemap.xml
+Sitemap: https://vitok-sport.ru/sitemap.xml
